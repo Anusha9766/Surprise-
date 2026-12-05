@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Surprise For You Nani❤️</title>
+<style>
+body {
+  background: linear-gradient(135deg,#090909,#300014);
+  color: white;
+  font-family: Georgia,serif;
+  text-align: center;
+  padding: 25px 15px;
+}
+.card {
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 25px 18px;
+  border: 1px solid #8b1e3f;
+  border-radius: 20px;
+  background: #16050d;
+  line-height: 1.8;
+}
+h1,h2 { color: #ff6688; }
+p { color: #ffc0cb; font-size: 17px; }
+button {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  margin: 14px auto;
+  padding: 14px;
+  border: 1px solid #ff6688;
+  border-radius: 12px;
+  background: #8b1e3f;
+  color: white;
+  font-size: 16px;
+}
+#message { display:none; }
+.signature {
+  text-align: right;
+  font-size: 14px;
+  color: #ffb6c8;
+  margin-top: 25px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>Hello Nani❤️‍🩹</h1>
+<h3>A Little Surprise For You🥹</h3>
+<p>My Dear Husband🌎</p>
+<div style="font-size:32px">🫂😘🌎</div>
+</div>
+
+<button onclick="show('heart')">Open My Heart❤️</button>
+<button onclick="show('quote')">A Little Thought For You💕</button>
+<button onclick="show('letter')">A Cute Letter💌</button>
+<button onclick="show('final')">One Last Thing For You ❤️</button>
+
+<div class="card" id="message"></div>
+
+<script>
+function show(type) {
+  const box = document.getElementById("message");
+  let content = "";
+
+  if(type === "heart") {
+    content = `
+    <h2>Dear Nani❤️</h2>
+    <p>You are someone truly special to me🫶</p>
+    <p>Your smile means more than you know🥹</p>
+    <h3>I'm so lucky to have you💗</h3>`;
+  }
+
+  if(type === "quote") {
+    const quotes = [
+      "You are my favourite person in this whole world🌍❤️",
+      "Among billions of people, my heart chose you🥹",
+      "You make my ordinary days beautiful💗",
+      "I don't need a perfect world, I just need you in mine❤️",
+      "You are my favourite feeling🫶"
+    ];
+    content = `<h2>A Little Thought For You 💕</h2><p>${quotes[Math.floor(Math.random()*quotes.length)]}</p>`;
+  }
+
+  if(type === "letter") {
+    content = `
+    <h2>Dear Nani❤️‍🩹</h2>
+    <p>I don't know how to explain what you mean to me🌎❤️‍🩹</p>
+    <p>You make my world a little more beautiful😘</p>
+    <p>Your happiness matters to me🥰<br>
+    Your smile is precious to me🥹<br>
+    You will always have a special place in my heart🫶</p>
+    <h3>You are special. More than words can say🥰
+    </h3>
+    <p>With lots of love💗</p>
+    <div class="signature">Forever Yours,<br><b>Anusha Kiran ❤️‍🩹</b></div>`;
+  }
+
+  if(type === "final") {
+    content = `
+    <h2> Dear Nani❤️</h2>
+    <p>Distance doesn't change what someone means to your heart💜</p>
+    <h2>You're truly special to me🥹</h2>
+    <h3>Never forget that❤️</h3>
+    <p>Forever Yours🤗</p>`;
+  }
+
+  box.innerHTML = content;
+  box.style.display = "block";
+  box.scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
